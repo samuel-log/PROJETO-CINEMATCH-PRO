@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineMatch Pro</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body>
+
+<header>
+
+<nav class="menu">
+
+<h1>CineMatch Pro</h1>
+
+<ul>
+<li><a href="index.html">Cadastro</a></li>
+<li><a href="catalogo.html">Catálogo</a></li>
+
+<li>
+<a href="https://www.imdb.com/chart/top/"
+target="_blank">
+Sugestões
+</a>
+</li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+<main>
+
+<section class="container">
+
+
+<h2>Cadastrar Filme</h2>
+
+
+<form id="formFilme">
+
+
+<label for="titulo">
+Título do Filme
+</label>
+
+<input 
+id="titulo"
+type="text"
+required>
+
+
+<label for="ano">
+Ano
+</label>
+
+<input
+id="ano"
+type="number"
+required>
+
+
+<label for="capa">
+URL da Capa
+</label>
+
+<input
+id="capa"
+type="url"
+required>
+
+
+<label for="trailer">
+URL do Trailer YouTube
+</label>
+
+<input
+id="trailer"
+type="url"
+required>
+
+
+<label for="minutos">
+Tempo Assistido (min)
+</label>
+
+<input
+id="minutos"
+type="number"
+required>
+
+
+<button>
+Salvar Filme
+</button>
+
+
+</form>
+
+
+</section>
+
+</main>
+
+
+<script src="js/main.js"></script>
+
+</body>
+
+</html>
